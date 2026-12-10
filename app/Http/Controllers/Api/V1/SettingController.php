@@ -79,6 +79,7 @@ class SettingController extends Controller
             'seo_og_image' => $settings->seo_og_image ? asset('storage/' . $settings->seo_og_image) : null,
             'seo_business_name_ar' => $settings->seo_business_name_ar,
             'seo_business_name_en' => $settings->seo_business_name_en,
+            'seo_tiktok_url' => $settings->seo_tiktok_url,
         ]);
     }
     /**
